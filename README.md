@@ -1,4 +1,4 @@
-# git_gud-mp3-player-for-pi-4
+# your mom
 A personal project 
 MATERIALS;
 16x2 lcd OR 0.96 in OLED
